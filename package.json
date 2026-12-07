@@ -47,7 +47,7 @@
         "browser-sync": "^3.0.2",
         "clean-css": "^5.3.3",
         "concurrently": "^10.0.3",
-        "del": "^3.0.0",
+        "del": "^9.0.1",
         "nodemon": "^3.1.11",
         "uglify-js": "^3.19.3"
     }
